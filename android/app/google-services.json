@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "486074246930",
+    "project_id": "wasfa-bccc6",
+    "storage_bucket": "wasfa-bccc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486074246930:android:a1e213ebc7d343a8faf5cb",
+        "android_client_info": {
+          "package_name": "com.example.wasfa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "486074246930-tfqh6l0qn7h8p4p5mi3tf81td5ivnr2g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwGct_UT2csxRdSi9oUuLCCAICrFXT6h4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "486074246930-tfqh6l0qn7h8p4p5mi3tf81td5ivnr2g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

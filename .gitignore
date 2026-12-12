@@ -1,0 +1,24 @@
+# Secrets: never commit API keys. Use .env.example for placeholders only.
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+key.properties
+
+# Python bytecode (from design-system tooling)
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Flutter/Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+/build/
+android/local.properties

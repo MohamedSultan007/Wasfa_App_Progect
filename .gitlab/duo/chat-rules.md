@@ -1,0 +1,4 @@
+- Reply in Egyptian Arabic and keep explanations brief
+- Write code comments and identifiers in English
+- Ask before modifying files outside the project source directory
+- Review changes before committing and keep commits small and focused
