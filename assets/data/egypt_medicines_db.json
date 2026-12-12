@@ -1,0 +1,1174 @@
+{
+  "version": 1,
+  "disclaimerAr": "معلومات عامة للتعرّف على الدواء وليست تشخيصاً أو بديلاً عن النشرة أو الطبيب والصيدلي. قد تختلف دواعي الاستعمال حسب الحالة والتركيبة.",
+  "disclaimerEn": "General identification information only; not a diagnosis or substitute for the product leaflet, doctor, or pharmacist. Uses vary by patient and formulation.",
+  "sources": [
+    "MedlinePlus Drug Information (generic ingredient references)",
+    "NHS Medicines A to Z (general patient-use information)",
+    "Product leaflets approved by the Egyptian Drug Authority; verify the exact local brand and formulation"
+  ],
+  "egyptianProducts": [
+    {
+      "aliases": [
+        "Acretin",
+        "أكرتين",
+        "أكريتين",
+        "أكراتين"
+      ],
+      "name": "Acretin 0.025% cream 30 g",
+      "arabic": "أكرتين 0.025% كريم 30 جم",
+      "active": "tretinoin",
+      "price": 38,
+      "dosage_form": "topical cream",
+      "priceSource": "https://eg-drugs-api.mahmoudfalous.workers.dev/v1/search",
+      "priceCheckedOn": "2026-12-11"
+    },
+    {
+      "aliases": [
+        "Acretin",
+        "أكرتين",
+        "أكريتين",
+        "أكراتين"
+      ],
+      "name": "Acretin 0.05% cream 30 g",
+      "arabic": "أكرتين 0.05% كريم 30 جم",
+      "active": "tretinoin",
+      "price": 43,
+      "dosage_form": "topical cream",
+      "priceSource": "https://eg-drugs-api.mahmoudfalous.workers.dev/v1/search",
+      "priceCheckedOn": "2026-12-11"
+    },
+    {
+      "aliases": [
+        "Acne Free",
+        "أكني فري"
+      ],
+      "name": "Acne Free 0.05% cream 30 g",
+      "arabic": "أكني فري 0.05% كريم 30 جم",
+      "active": "tretinoin",
+      "price": 27,
+      "dosage_form": "topical cream",
+      "priceSource": "https://eg-drugs-api.mahmoudfalous.workers.dev/v1/search",
+      "priceCheckedOn": "2026-12-11"
+    },
+    {
+      "aliases": [
+        "Bepanthen",
+        "بيبانثين",
+        "بيبانتين"
+      ],
+      "name": "Bepanthen cream 30 g",
+      "arabic": "بيبانثين كريم 30 جم",
+      "active": "dexpanthenol",
+      "price": 225,
+      "dosage_form": "topical cream",
+      "priceSource": "https://eg-drugs-api.mahmoudfalous.workers.dev/v1/search",
+      "priceCheckedOn": "2026-12-11"
+    },
+    {
+      "aliases": [
+        "Panthenol",
+        "بانثينول"
+      ],
+      "name": "Panthenol 2% cream 15 g",
+      "arabic": "بانثينول 2% كريم 15 جم",
+      "active": "panthenol",
+      "price": 40,
+      "dosage_form": "topical cream",
+      "priceSource": "https://eg-drugs-api.mahmoudfalous.workers.dev/v1/search",
+      "priceCheckedOn": "2026-12-11"
+    },
+    {
+      "aliases": [
+        "Macro Panthenol",
+        "ماكرو بانثينول"
+      ],
+      "name": "Macro Panthenol cream 50 g",
+      "arabic": "ماكرو بانثينول كريم 50 جم",
+      "active": "panthenol+glycerin+paraffin oil",
+      "price": 70,
+      "dosage_form": "topical cream",
+      "priceSource": "https://eg-drugs-api.mahmoudfalous.workers.dev/v1/search",
+      "priceCheckedOn": "2026-12-11"
+    }
+  ],
+  "medicines": [
+    {
+      "brandEn": "Hibiotic",
+      "brandAr": "هيبيوتك",
+      "aliases": [
+        "Hibiotic",
+        "هيبيوتك"
+      ],
+      "ingredients": [
+        "amoxicillin",
+        "clavulanate"
+      ],
+      "categoryAr": "مضاد حيوي",
+      "categoryEn": "Antibiotic",
+      "purposeAr": "مضاد حيوي يجمع مادتين للمساعدة في علاج بعض الالتهابات البكتيرية بوصفة الطبيب.",
+      "purposeEn": "A two-ingredient antibiotic used for certain bacterial infections when prescribed.",
+      "foodAdviceAr": "غالباً يؤخذ مع بداية الأكل لتقليل اضطراب المعدة؛ اتبع النشرة والوصفة.",
+      "foodAdviceEn": "Often taken at the start of a meal to reduce stomach upset; follow the leaflet and prescription."
+    },
+    {
+      "brandEn": "Augmentin",
+      "brandAr": "أوجمنتين",
+      "aliases": [
+        "Augmentin",
+        "أوجمنتين"
+      ],
+      "ingredients": [
+        "amoxicillin",
+        "clavulanate"
+      ],
+      "categoryAr": "مضاد حيوي",
+      "categoryEn": "Antibiotic",
+      "purposeAr": "مضاد حيوي يجمع مادتين للمساعدة في علاج بعض الالتهابات البكتيرية بوصفة الطبيب.",
+      "purposeEn": "A two-ingredient antibiotic used for certain bacterial infections when prescribed.",
+      "foodAdviceAr": "غالباً يؤخذ مع بداية الأكل لتقليل اضطراب المعدة؛ اتبع النشرة والوصفة.",
+      "foodAdviceEn": "Often taken at the start of a meal to reduce stomach upset; follow the leaflet and prescription."
+    },
+    {
+      "brandEn": "Amoxil",
+      "brandAr": "أموكسيل",
+      "aliases": [
+        "Amoxil",
+        "أموكسيل"
+      ],
+      "ingredients": [
+        "amoxicillin"
+      ],
+      "categoryAr": "مضاد حيوي",
+      "categoryEn": "Antibiotic",
+      "purposeAr": "مضاد حيوي من عائلة البنسلين لعلاج بعض الالتهابات البكتيرية بوصفة الطبيب.",
+      "purposeEn": "A penicillin-family antibiotic used for certain bacterial infections when prescribed.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ اتبع النشرة والوصفة.",
+      "foodAdviceEn": "Usually may be taken with or without food; follow the leaflet and prescription."
+    },
+    {
+      "brandEn": "Zithromax",
+      "brandAr": "زيثروماكس",
+      "aliases": [
+        "Zithromax",
+        "زيثروماكس",
+        "Azithromycin"
+      ],
+      "ingredients": [
+        "azithromycin"
+      ],
+      "categoryAr": "مضاد حيوي",
+      "categoryEn": "Antibiotic",
+      "purposeAr": "مضاد حيوي يُستخدم لبعض الالتهابات البكتيرية بوصفة الطبيب.",
+      "purposeEn": "An antibiotic used for certain bacterial infections when prescribed.",
+      "foodAdviceAr": "تختلف علاقة الأكل حسب الشكل الدوائي؛ راجع نشرة العبوة.",
+      "foodAdviceEn": "Food instructions vary by formulation; check the product leaflet."
+    },
+    {
+      "brandEn": "Klacid",
+      "brandAr": "كلاسيد",
+      "aliases": [
+        "Klacid",
+        "كلاسيد",
+        "Clarithromycin"
+      ],
+      "ingredients": [
+        "clarithromycin"
+      ],
+      "categoryAr": "مضاد حيوي",
+      "categoryEn": "Antibiotic",
+      "purposeAr": "مضاد حيوي يُستخدم لبعض الالتهابات البكتيرية بوصفة الطبيب.",
+      "purposeEn": "An antibiotic used for certain bacterial infections when prescribed.",
+      "foodAdviceAr": "تختلف علاقة الأكل حسب الشكل الدوائي؛ راجع نشرة العبوة.",
+      "foodAdviceEn": "Food instructions vary by formulation; check the product leaflet."
+    },
+    {
+      "brandEn": "Flagyl",
+      "brandAr": "فلاجيل",
+      "aliases": [
+        "Flagyl",
+        "فلاجيل",
+        "Metronidazole"
+      ],
+      "ingredients": [
+        "metronidazole"
+      ],
+      "categoryAr": "مضاد للعدوى",
+      "categoryEn": "Antimicrobial",
+      "purposeAr": "دواء مضاد لبعض أنواع العدوى البكتيرية والطفيليات بوصفة الطبيب.",
+      "purposeEn": "An antimicrobial used for certain bacterial and parasitic infections when prescribed.",
+      "foodAdviceAr": "قد يساعد تناوله مع الطعام في تقليل اضطراب المعدة. تجنب الكحول أثناء العلاج وبعده حسب النشرة واسأل الصيدلي عن المدة.",
+      "foodAdviceEn": "Taking it with food may reduce stomach upset. Avoid alcohol during treatment and afterward as directed in the leaflet; ask a pharmacist about timing."
+    },
+    {
+      "brandEn": "Cipro",
+      "brandAr": "سيبرو",
+      "aliases": [
+        "Cipro",
+        "سيبرو",
+        "Ciprofloxacin"
+      ],
+      "ingredients": [
+        "ciprofloxacin"
+      ],
+      "categoryAr": "مضاد حيوي",
+      "categoryEn": "Antibiotic",
+      "purposeAr": "مضاد حيوي يُستخدم لبعض الالتهابات البكتيرية المحددة بوصفة الطبيب.",
+      "purposeEn": "An antibiotic used for selected bacterial infections when prescribed.",
+      "foodAdviceAr": "افصل الجرعة عن اللبن ومكملات الحديد أو الكالسيوم ومضادات الحموضة حسب النشرة؛ اسأل الصيدلي عن الفاصل المناسب.",
+      "foodAdviceEn": "Separate it from dairy, iron or calcium supplements, and antacids as directed in the leaflet; ask a pharmacist about timing."
+    },
+    {
+      "brandEn": "Tavanic",
+      "brandAr": "تافانيك",
+      "aliases": [
+        "Tavanic",
+        "تافانيك",
+        "Levofloxacin"
+      ],
+      "ingredients": [
+        "levofloxacin"
+      ],
+      "categoryAr": "مضاد حيوي",
+      "categoryEn": "Antibiotic",
+      "purposeAr": "مضاد حيوي يُستخدم لبعض الالتهابات البكتيرية المحددة بوصفة الطبيب.",
+      "purposeEn": "An antibiotic used for selected bacterial infections when prescribed.",
+      "foodAdviceAr": "افصل الجرعة عن مكملات الحديد أو الكالسيوم ومضادات الحموضة حسب النشرة.",
+      "foodAdviceEn": "Separate it from iron or calcium supplements and antacids as directed in the leaflet."
+    },
+    {
+      "brandEn": "Panadol",
+      "brandAr": "بانادول",
+      "aliases": [
+        "Panadol",
+        "بانادول"
+      ],
+      "ingredients": [
+        "paracetamol"
+      ],
+      "categoryAr": "مسكن وخافض حرارة",
+      "categoryEn": "Pain and fever relief",
+      "purposeAr": "ده مسكن للألم وخاففض الحراره بيساعد جسمك يتعامل مع الآلام والحرارة بشكل أهدأ.",
+      "purposeEn": "Used to relieve pain and reduce fever by helping the body respond to discomfort and elevated temperature.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً. انتبه لعدم جمع أكثر من منتج يحتوي على باراسيتامول.",
+      "foodAdviceEn": "Usually may be taken with or without food. Avoid combining multiple products containing paracetamol."
+    },
+    {
+      "brandEn": "Abimol",
+      "brandAr": "أبيمول",
+      "aliases": [
+        "Abimol",
+        "أبيمول"
+      ],
+      "ingredients": [
+        "paracetamol"
+      ],
+      "categoryAr": "مسكن وخافض حرارة",
+      "categoryEn": "Pain and fever relief",
+      "purposeAr": "ده مسكن للألم وخافض للحرارة بيساعد الجسم يتعامل مع الآلام والحرارة بشكل أهدأ.",
+      "purposeEn": "Used to relieve pain and reduce fever by helping the body respond to discomfort and elevated temperature.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً. انتبه لعدم جمع أكثر من منتج يحتوي على باراسيتامول.",
+      "foodAdviceEn": "Usually may be taken with or without food. Avoid combining multiple products containing paracetamol."
+    },
+    {
+      "brandEn": "Cataflam",
+      "brandAr": "كتافلام",
+      "aliases": [
+        "Cataflam",
+        "كتافلام"
+      ],
+      "ingredients": [
+        "diclofenac"
+      ],
+      "categoryAr": "مسكن ومضاد التهاب",
+      "categoryEn": "Pain and inflammation relief",
+      "purposeAr": "مسكن ومضاد التهاب من مضادات الالتهاب غير الستيرويدية.",
+      "purposeEn": "A non-steroidal anti-inflammatory medicine used for pain and inflammation.",
+      "foodAdviceAr": "يُفضّل تناوله مع الطعام أو بعده لتقليل تهيج المعدة؛ لا تجمعه مع مسكن مشابه دون سؤال مختص.",
+      "foodAdviceEn": "Often taken with or after food to reduce stomach irritation; do not combine with a similar pain reliever without professional advice."
+    },
+    {
+      "brandEn": "Voltaren",
+      "brandAr": "فولتارين",
+      "aliases": [
+        "Voltaren",
+        "فولتارين"
+      ],
+      "ingredients": [
+        "diclofenac"
+      ],
+      "categoryAr": "مسكن ومضاد التهاب",
+      "categoryEn": "Pain and inflammation relief",
+      "purposeAr": "مسكن ومضاد التهاب من مضادات الالتهاب غير الستيرويدية.",
+      "purposeEn": "A non-steroidal anti-inflammatory medicine used for pain and inflammation.",
+      "foodAdviceAr": "تختلف النصيحة حسب الشكل؛ الأقراص غالباً مع الطعام أو بعده. لا تجمعه مع مسكن مشابه دون سؤال مختص.",
+      "foodAdviceEn": "Instructions vary by formulation; tablets are often taken with or after food. Do not combine with a similar pain reliever without professional advice."
+    },
+    {
+      "brandEn": "Brufen",
+      "brandAr": "بروفين",
+      "aliases": [
+        "Brufen",
+        "بروفين"
+      ],
+      "ingredients": [
+        "ibuprofen"
+      ],
+      "categoryAr": "مسكن ومضاد التهاب",
+      "categoryEn": "Pain and inflammation relief",
+      "purposeAr": "مسكن وخافض حرارة ومضاد التهاب من مضادات الالتهاب غير الستيرويدية.",
+      "purposeEn": "A non-steroidal anti-inflammatory medicine used for pain, fever, and inflammation.",
+      "foodAdviceAr": "يُفضّل تناوله مع الطعام أو بعده لتقليل تهيج المعدة؛ لا تجمعه مع مسكن مشابه دون سؤال مختص.",
+      "foodAdviceEn": "Often taken with or after food to reduce stomach irritation; do not combine with a similar pain reliever without professional advice."
+    },
+    {
+      "brandEn": "Advil",
+      "brandAr": "أدفيل",
+      "aliases": [
+        "Advil",
+        "أدفيل"
+      ],
+      "ingredients": [
+        "ibuprofen"
+      ],
+      "categoryAr": "مسكن ومضاد التهاب",
+      "categoryEn": "Pain and inflammation relief",
+      "purposeAr": "مسكن وخافض حرارة ومضاد التهاب من مضادات الالتهاب غير الستيرويدية.",
+      "purposeEn": "A non-steroidal anti-inflammatory medicine used for pain, fever, and inflammation.",
+      "foodAdviceAr": "يُفضّل تناوله مع الطعام أو بعده لتقليل تهيج المعدة؛ لا تجمعه مع مسكن مشابه دون سؤال مختص.",
+      "foodAdviceEn": "Often taken with or after food to reduce stomach irritation; do not combine with a similar pain reliever without professional advice."
+    },
+    {
+      "brandEn": "Aspirin",
+      "brandAr": "أسبرين",
+      "aliases": [
+        "Aspirin",
+        "أسبرين",
+        "Acetylsalicylic acid"
+      ],
+      "ingredients": [
+        "aspirin"
+      ],
+      "categoryAr": "مسكن أو مضاد صفائح حسب الجرعة",
+      "categoryEn": "Pain relief or antiplatelet, depending on dose",
+      "purposeAr": "قد يُستخدم لتخفيف الألم أو بجرعات يحددها الطبيب لتقليل التصاق الصفائح؛ الاستخدام يعتمد على الجرعة والحالة.",
+      "purposeEn": "May relieve pain or, at clinician-directed doses, reduce platelet clumping; use depends on dose and condition.",
+      "foodAdviceAr": "قد يُؤخذ مع الطعام لتقليل تهيج المعدة. لا تبدأه أو توقفه من نفسك، خصوصاً مع مميعات الدم.",
+      "foodAdviceEn": "May be taken with food to reduce stomach irritation. Do not start or stop it on your own, especially with blood thinners."
+    },
+    {
+      "brandEn": "Plavix",
+      "brandAr": "بلافيكس",
+      "aliases": [
+        "Plavix",
+        "بلافيكس",
+        "Clopidogrel"
+      ],
+      "ingredients": [
+        "clopidogrel"
+      ],
+      "categoryAr": "مضاد صفائح",
+      "categoryEn": "Antiplatelet",
+      "purposeAr": "يقلل التصاق الصفائح الدموية للمساعدة في الوقاية من الجلطات في حالات يحددها الطبيب.",
+      "purposeEn": "Reduces platelet clumping to help prevent clots in conditions specified by a clinician.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً. لا توقفه من نفسك واسأل الطبيب قبل إضافة مسكنات.",
+      "foodAdviceEn": "Usually may be taken with or without food. Do not stop it on your own; ask before adding pain relievers."
+    },
+    {
+      "brandEn": "Marevan",
+      "brandAr": "ماريفان",
+      "aliases": [
+        "Marevan",
+        "ماريفان",
+        "Warfarin"
+      ],
+      "ingredients": [
+        "warfarin"
+      ],
+      "categoryAr": "مضاد تجلط",
+      "categoryEn": "Anticoagulant",
+      "purposeAr": "مضاد تجلط يحتاج متابعة منتظمة وتحاليل سيولة يحددها الطبيب.",
+      "purposeEn": "An anticoagulant that requires regular clinician-directed clotting tests.",
+      "foodAdviceAr": "حافظ على نمط ثابت للأطعمة الغنية بفيتامين ك، ولا تغيّر أكلك أو تضف دواءً دون مراجعة الطبيب أو الصيدلي.",
+      "foodAdviceEn": "Keep vitamin K-rich foods consistent; check with a clinician before major diet changes or adding medicines."
+    },
+    {
+      "brandEn": "Xarelto",
+      "brandAr": "زارلتو",
+      "aliases": [
+        "Xarelto",
+        "زارلتو",
+        "Rivaroxaban"
+      ],
+      "ingredients": [
+        "rivaroxaban"
+      ],
+      "categoryAr": "مضاد تجلط",
+      "categoryEn": "Anticoagulant",
+      "purposeAr": "مضاد تجلط للمساعدة في الوقاية أو العلاج في حالات يحددها الطبيب.",
+      "purposeEn": "An anticoagulant used for prevention or treatment in clinician-specified conditions.",
+      "foodAdviceAr": "تعتمد علاقة الطعام على التركيز؛ بعض الجرعات تؤخذ مع الطعام. راجع النشرة ولا توقفه من نفسك.",
+      "foodAdviceEn": "Food instructions depend on strength; some doses are taken with food. Check the leaflet and do not stop it on your own."
+    },
+    {
+      "brandEn": "Eliquis",
+      "brandAr": "إليكويس",
+      "aliases": [
+        "Eliquis",
+        "إليكويس",
+        "Apixaban"
+      ],
+      "ingredients": [
+        "apixaban"
+      ],
+      "categoryAr": "مضاد تجلط",
+      "categoryEn": "Anticoagulant",
+      "purposeAr": "مضاد تجلط للمساعدة في الوقاية أو العلاج في حالات يحددها الطبيب.",
+      "purposeEn": "An anticoagulant used for prevention or treatment in clinician-specified conditions.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً. لا توقفه من نفسك واسأل قبل استخدام مسكنات.",
+      "foodAdviceEn": "Usually may be taken with or without food. Do not stop it on your own; ask before using pain relievers."
+    },
+    {
+      "brandEn": "Concor",
+      "brandAr": "كونكور",
+      "aliases": [
+        "Concor",
+        "كونكور",
+        "Bisoprolol"
+      ],
+      "ingredients": [
+        "bisoprolol"
+      ],
+      "categoryAr": "حاصر بيتا للقلب والضغط",
+      "categoryEn": "Beta blocker for heart and blood pressure",
+      "purposeAr": "دواء يساعد على تنظيم ضربات القلب وخفض ضغط الدم في حالات يحددها الطبيب.",
+      "purposeEn": "Helps control heart rate and lower blood pressure in clinician-specified conditions.",
+      "foodAdviceAr": "يؤخذ في موعد ثابت حسب الوصفة؛ لا توقفه فجأة من نفسك.",
+      "foodAdviceEn": "Take at a consistent time as prescribed; do not stop suddenly on your own."
+    },
+    {
+      "brandEn": "Tenormin",
+      "brandAr": "تينورمين",
+      "aliases": [
+        "Tenormin",
+        "تينورمين",
+        "Atenolol"
+      ],
+      "ingredients": [
+        "atenolol"
+      ],
+      "categoryAr": "حاصر بيتا للقلب والضغط",
+      "categoryEn": "Beta blocker for heart and blood pressure",
+      "purposeAr": "دواء يساعد على خفض ضغط الدم وتنظيم عمل القلب حسب وصف الطبيب.",
+      "purposeEn": "Helps lower blood pressure and manage heart activity as prescribed.",
+      "foodAdviceAr": "يؤخذ في موعد ثابت حسب الوصفة؛ لا توقفه فجأة من نفسك.",
+      "foodAdviceEn": "Take at a consistent time as prescribed; do not stop suddenly on your own."
+    },
+    {
+      "brandEn": "Norvasc",
+      "brandAr": "نورفاسك",
+      "aliases": [
+        "Norvasc",
+        "نورفاسك",
+        "Amlodipine"
+      ],
+      "ingredients": [
+        "amlodipine"
+      ],
+      "categoryAr": "دواء للضغط والذبحة",
+      "categoryEn": "Blood pressure and angina medicine",
+      "purposeAr": "يساعد على خفض ضغط الدم وقد يُستخدم للذبحة الصدرية بوصفة الطبيب.",
+      "purposeEn": "Helps lower blood pressure and may be prescribed for angina.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً وفي موعد ثابت.",
+      "foodAdviceEn": "Usually may be taken with or without food at a consistent time."
+    },
+    {
+      "brandEn": "Coversyl",
+      "brandAr": "كوفيرسيل",
+      "aliases": [
+        "Coversyl",
+        "كوفيرسيل",
+        "Perindopril"
+      ],
+      "ingredients": [
+        "perindopril"
+      ],
+      "categoryAr": "مثبط للإنزيم المحول للأنجيوتنسين",
+      "categoryEn": "ACE inhibitor",
+      "purposeAr": "يساعد على خفض ضغط الدم وحماية القلب في حالات يحددها الطبيب.",
+      "purposeEn": "Helps lower blood pressure and protect the heart in clinician-specified conditions.",
+      "foodAdviceAr": "تختلف تعليمات الطعام حسب المنتج؛ راجع النشرة وخذه بالطريقة المحددة في الوصفة.",
+      "foodAdviceEn": "Food instructions vary by product; check the leaflet and follow the prescription."
+    },
+    {
+      "brandEn": "Zestril",
+      "brandAr": "زيستريل",
+      "aliases": [
+        "Zestril",
+        "زيستريل",
+        "Lisinopril"
+      ],
+      "ingredients": [
+        "lisinopril"
+      ],
+      "categoryAr": "مثبط للإنزيم المحول للأنجيوتنسين",
+      "categoryEn": "ACE inhibitor",
+      "purposeAr": "يساعد على خفض ضغط الدم ودعم علاج بعض حالات القلب بوصفة الطبيب.",
+      "purposeEn": "Helps lower blood pressure and support treatment of some heart conditions when prescribed.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ راقب الضغط حسب تعليمات الطبيب.",
+      "foodAdviceEn": "Usually may be taken with or without food; monitor blood pressure as directed."
+    },
+    {
+      "brandEn": "Diovan",
+      "brandAr": "ديوفان",
+      "aliases": [
+        "Diovan",
+        "ديوفان",
+        "Valsartan"
+      ],
+      "ingredients": [
+        "valsartan"
+      ],
+      "categoryAr": "دواء للضغط من حاصرات مستقبلات الأنجيوتنسين",
+      "categoryEn": "Angiotensin receptor blocker",
+      "purposeAr": "يساعد على خفض ضغط الدم وقد يُستخدم لبعض حالات القلب بوصفة الطبيب.",
+      "purposeEn": "Helps lower blood pressure and may be used for some heart conditions when prescribed.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ راجع النشرة.",
+      "foodAdviceEn": "Usually may be taken with or without food; check the leaflet."
+    },
+    {
+      "brandEn": "Co-Diovan",
+      "brandAr": "كو ديوفان",
+      "aliases": [
+        "Co-Diovan",
+        "Co Diovan",
+        "كو ديوفان"
+      ],
+      "ingredients": [
+        "valsartan",
+        "hydrochlorothiazide"
+      ],
+      "categoryAr": "دواء مركب للضغط",
+      "categoryEn": "Combination blood pressure medicine",
+      "purposeAr": "يجمع دواءين للمساعدة في خفض ضغط الدم بوصفة الطبيب.",
+      "purposeEn": "Combines two medicines to help lower blood pressure when prescribed.",
+      "foodAdviceAr": "يؤخذ بانتظام حسب الوصفة؛ راجع النشرة بشأن الطعام وموعد الجرعة.",
+      "foodAdviceEn": "Take regularly as prescribed; check the leaflet for food and timing instructions."
+    },
+    {
+      "brandEn": "Lasix",
+      "brandAr": "لازيكس",
+      "aliases": [
+        "Lasix",
+        "لازيكس",
+        "Furosemide"
+      ],
+      "ingredients": [
+        "furosemide"
+      ],
+      "categoryAr": "مدر للبول",
+      "categoryEn": "Diuretic",
+      "purposeAr": "يساعد الجسم على التخلص من السوائل الزائدة وقد يُستخدم للضغط أو التورم بوصفة الطبيب.",
+      "purposeEn": "Helps remove excess fluid and may be prescribed for blood pressure or swelling.",
+      "foodAdviceAr": "قد يزيد التبول؛ اتبع توقيت الطبيب لتقليل الإزعاج ليلاً، ولا تغيّر السوائل أو الملح دون نصيحة.",
+      "foodAdviceEn": "May increase urination; follow your clinician's timing advice and do not change fluid or salt intake without guidance."
+    },
+    {
+      "brandEn": "Aldactone",
+      "brandAr": "ألداكتون",
+      "aliases": [
+        "Aldactone",
+        "ألداكتون",
+        "Spironolactone"
+      ],
+      "ingredients": [
+        "spironolactone"
+      ],
+      "categoryAr": "مدر للبول حافظ للبوتاسيوم",
+      "categoryEn": "Potassium-sparing diuretic",
+      "purposeAr": "يساعد على التخلص من السوائل وقد يُستخدم للضغط أو القلب مع متابعة البوتاسيوم.",
+      "purposeEn": "Helps remove fluid and may be used for blood pressure or heart conditions with potassium monitoring.",
+      "foodAdviceAr": "تجنب بدائل الملح أو مكملات البوتاسيوم إلا بتوجيه الطبيب.",
+      "foodAdviceEn": "Avoid potassium supplements or salt substitutes unless your clinician advises them."
+    },
+    {
+      "brandEn": "Glucophage",
+      "brandAr": "جلوكوفاج",
+      "aliases": [
+        "Glucophage",
+        "جلوكوفاج",
+        "Metformin"
+      ],
+      "ingredients": [
+        "metformin"
+      ],
+      "categoryAr": "دواء للسكري",
+      "categoryEn": "Diabetes medicine",
+      "purposeAr": "يساعد على ضبط سكر الدم لدى بعض مرضى السكري من النوع الثاني.",
+      "purposeEn": "Helps manage blood sugar in some people with type 2 diabetes.",
+      "foodAdviceAr": "غالباً يؤخذ مع الطعام لتقليل اضطراب المعدة. أخبر الطبيب قبل فحوصات الصبغة وتجنب الإفراط في الكحول.",
+      "foodAdviceEn": "Often taken with food to reduce stomach upset. Tell your clinician before contrast imaging and avoid heavy alcohol use."
+    },
+    {
+      "brandEn": "Diamicron",
+      "brandAr": "دياميكرون",
+      "aliases": [
+        "Diamicron",
+        "دياميكرون",
+        "Gliclazide"
+      ],
+      "ingredients": [
+        "gliclazide"
+      ],
+      "categoryAr": "دواء للسكري",
+      "categoryEn": "Diabetes medicine",
+      "purposeAr": "يساعد على خفض سكر الدم لدى بعض مرضى السكري من النوع الثاني.",
+      "purposeEn": "Helps lower blood sugar in some people with type 2 diabetes.",
+      "foodAdviceAr": "تختلف التعليمات حسب الشكل؛ يرتبط بعضه بوجبة الإفطار. اتبع وصف طبيبك لتجنب هبوط السكر.",
+      "foodAdviceEn": "Instructions vary by formulation; some are linked to breakfast. Follow your clinician's directions to reduce low-blood-sugar risk."
+    },
+    {
+      "brandEn": "Amaryl",
+      "brandAr": "أماريل",
+      "aliases": [
+        "Amaryl",
+        "أماريل",
+        "Glimepiride"
+      ],
+      "ingredients": [
+        "glimepiride"
+      ],
+      "categoryAr": "دواء للسكري",
+      "categoryEn": "Diabetes medicine",
+      "purposeAr": "يساعد على خفض سكر الدم لدى بعض مرضى السكري من النوع الثاني.",
+      "purposeEn": "Helps lower blood sugar in some people with type 2 diabetes.",
+      "foodAdviceAr": "عادة يؤخذ مع أول وجبة رئيسية حسب الوصفة؛ لا تتجاوز الوجبة دون اتباع خطة الطبيب.",
+      "foodAdviceEn": "Usually taken with the first main meal as prescribed; follow your clinician's plan if a meal is missed."
+    },
+    {
+      "brandEn": "Januvia",
+      "brandAr": "جانوفيا",
+      "aliases": [
+        "Januvia",
+        "جانوفيا",
+        "Sitagliptin"
+      ],
+      "ingredients": [
+        "sitagliptin"
+      ],
+      "categoryAr": "دواء للسكري",
+      "categoryEn": "Diabetes medicine",
+      "purposeAr": "يساعد على ضبط سكر الدم لدى بعض مرضى السكري من النوع الثاني.",
+      "purposeEn": "Helps manage blood sugar in some people with type 2 diabetes.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ اتبع الوصفة.",
+      "foodAdviceEn": "Usually may be taken with or without food; follow the prescription."
+    },
+    {
+      "brandEn": "Jardiance",
+      "brandAr": "جارديانس",
+      "aliases": [
+        "Jardiance",
+        "جارديانس",
+        "Empagliflozin"
+      ],
+      "ingredients": [
+        "empagliflozin"
+      ],
+      "categoryAr": "دواء للسكري والقلب",
+      "categoryEn": "Diabetes and heart medicine",
+      "purposeAr": "يساعد على ضبط السكر وقد يقدمه الطبيب لبعض مرضى القلب أو الكلى.",
+      "purposeEn": "Helps manage blood sugar and may be prescribed for some heart or kidney conditions.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً. اسأل الطبيب عن الجفاف وأيام المرض أو الصيام.",
+      "foodAdviceEn": "Usually may be taken with or without food. Ask your clinician about dehydration, illness, and fasting."
+    },
+    {
+      "brandEn": "Lantus",
+      "brandAr": "لانتوس",
+      "aliases": [
+        "Lantus",
+        "لانتوس",
+        "Insulin glargine"
+      ],
+      "ingredients": [
+        "insulin_glargine"
+      ],
+      "categoryAr": "إنسولين طويل المفعول",
+      "categoryEn": "Long-acting insulin",
+      "purposeAr": "إنسولين طويل المفعول للمساعدة في ضبط سكر الدم حسب خطة الطبيب.",
+      "purposeEn": "A long-acting insulin used to manage blood sugar as part of a clinician's plan.",
+      "foodAdviceAr": "لا يرتبط عادة بوجبة بعينها؛ لا تغيّر الجرعة أو موعد الحقن دون توجيه طبي.",
+      "foodAdviceEn": "Usually not tied to a specific meal; do not change the dose or injection time without medical guidance."
+    },
+    {
+      "brandEn": "Lipitor",
+      "brandAr": "ليبيتور",
+      "aliases": [
+        "Lipitor",
+        "ليبيتور",
+        "Atorvastatin"
+      ],
+      "ingredients": [
+        "atorvastatin"
+      ],
+      "categoryAr": "دواء لخفض الكوليسترول",
+      "categoryEn": "Cholesterol-lowering medicine",
+      "purposeAr": "يساعد على خفض الكوليسترول وتقليل مخاطر القلب لدى بعض المرضى.",
+      "purposeEn": "Helps lower cholesterol and cardiovascular risk in some patients.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ اسأل الصيدلي عن التداخلات مع أدوية أخرى.",
+      "foodAdviceEn": "Usually may be taken with or without food; ask a pharmacist about interactions with other medicines."
+    },
+    {
+      "brandEn": "Crestor",
+      "brandAr": "كريستور",
+      "aliases": [
+        "Crestor",
+        "كريستور",
+        "Rosuvastatin"
+      ],
+      "ingredients": [
+        "rosuvastatin"
+      ],
+      "categoryAr": "دواء لخفض الكوليسترول",
+      "categoryEn": "Cholesterol-lowering medicine",
+      "purposeAr": "يساعد على خفض الكوليسترول وتقليل مخاطر القلب لدى بعض المرضى.",
+      "purposeEn": "Helps lower cholesterol and cardiovascular risk in some patients.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ خذه في موعد ثابت حسب الوصفة.",
+      "foodAdviceEn": "Usually may be taken with or without food; take it consistently as prescribed."
+    },
+    {
+      "brandEn": "Zocor",
+      "brandAr": "زوكور",
+      "aliases": [
+        "Zocor",
+        "زوكور",
+        "Simvastatin"
+      ],
+      "ingredients": [
+        "simvastatin"
+      ],
+      "categoryAr": "دواء لخفض الكوليسترول",
+      "categoryEn": "Cholesterol-lowering medicine",
+      "purposeAr": "يساعد على خفض الكوليسترول وتقليل مخاطر القلب لدى بعض المرضى.",
+      "purposeEn": "Helps lower cholesterol and cardiovascular risk in some patients.",
+      "foodAdviceAr": "يؤخذ غالباً مساءً حسب الوصفة؛ تجنب الجريب فروت إذا نصت النشرة أو الصيدلي على ذلك.",
+      "foodAdviceEn": "Often taken in the evening as prescribed; avoid grapefruit if the leaflet or pharmacist advises it."
+    },
+    {
+      "brandEn": "Controloc",
+      "brandAr": "كونترولوك",
+      "aliases": [
+        "Controloc",
+        "كونترولوك",
+        "Pantoprazole"
+      ],
+      "ingredients": [
+        "pantoprazole"
+      ],
+      "categoryAr": "دواء لتقليل حموضة المعدة",
+      "categoryEn": "Acid-reducing medicine",
+      "purposeAr": "يقلل إفراز حمض المعدة للمساعدة في الحموضة أو الارتجاع حسب وصف الطبيب.",
+      "purposeEn": "Reduces stomach acid to help with heartburn or reflux when prescribed.",
+      "foodAdviceAr": "تختلف التعليمات حسب الشكل؛ الأقراص غالباً قبل الطعام. ابتلعها كما في النشرة.",
+      "foodAdviceEn": "Instructions vary by formulation; tablets are often taken before food. Use as directed in the leaflet."
+    },
+    {
+      "brandEn": "Nexium",
+      "brandAr": "نيكسيوم",
+      "aliases": [
+        "Nexium",
+        "نيكسيوم",
+        "Esomeprazole"
+      ],
+      "ingredients": [
+        "esomeprazole"
+      ],
+      "categoryAr": "دواء لتقليل حموضة المعدة",
+      "categoryEn": "Acid-reducing medicine",
+      "purposeAr": "يقلل إفراز حمض المعدة للمساعدة في الحموضة أو الارتجاع حسب وصف الطبيب.",
+      "purposeEn": "Reduces stomach acid to help with heartburn or reflux when prescribed.",
+      "foodAdviceAr": "تختلف التعليمات حسب الشكل؛ اسأل الصيدلي عن توقيته بالنسبة للأكل.",
+      "foodAdviceEn": "Instructions vary by formulation; ask a pharmacist about timing with food."
+    },
+    {
+      "brandEn": "Omeprazole",
+      "brandAr": "أوميبرازول",
+      "aliases": [
+        "Omeprazole",
+        "أوميبرازول"
+      ],
+      "ingredients": [
+        "omeprazole"
+      ],
+      "categoryAr": "دواء لتقليل حموضة المعدة",
+      "categoryEn": "Acid-reducing medicine",
+      "purposeAr": "يقلل إفراز حمض المعدة للمساعدة في الحموضة أو الارتجاع حسب وصف الطبيب.",
+      "purposeEn": "Reduces stomach acid to help with heartburn or reflux when prescribed.",
+      "foodAdviceAr": "غالباً يؤخذ قبل الطعام؛ اتبع نشرة المنتج والوصفة.",
+      "foodAdviceEn": "Often taken before food; follow the product leaflet and prescription."
+    },
+    {
+      "brandEn": "Antodine",
+      "brandAr": "أنتودين",
+      "aliases": [
+        "Antodine",
+        "أنتودين",
+        "Famotidine"
+      ],
+      "ingredients": [
+        "famotidine"
+      ],
+      "categoryAr": "دواء لتقليل حموضة المعدة",
+      "categoryEn": "Acid-reducing medicine",
+      "purposeAr": "يقلل حمض المعدة للمساعدة في الحموضة وتهيج المعدة حسب وصف الطبيب.",
+      "purposeEn": "Reduces stomach acid to help with heartburn and stomach irritation when prescribed.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ اتبع الوصفة.",
+      "foodAdviceEn": "Usually may be taken with or without food; follow the prescription."
+    },
+    {
+      "brandEn": "Motilium",
+      "brandAr": "موتيليوم",
+      "aliases": [
+        "Motilium",
+        "موتيليوم",
+        "Domperidone"
+      ],
+      "ingredients": [
+        "domperidone"
+      ],
+      "categoryAr": "دواء للغثيان وحركة المعدة",
+      "categoryEn": "Nausea and gut-motility medicine",
+      "purposeAr": "قد يساعد على تخفيف الغثيان وتحسين حركة المعدة لفترة يحددها الطبيب.",
+      "purposeEn": "May help relieve nausea and improve stomach movement for a duration set by a clinician.",
+      "foodAdviceAr": "تختلف التعليمات حسب المنتج؛ لا تستخدمه مدة أطول أو مع أدوية أخرى دون سؤال الصيدلي.",
+      "foodAdviceEn": "Instructions vary by product; do not use it longer or combine it with other medicines without pharmacist advice."
+    },
+    {
+      "brandEn": "Primperan",
+      "brandAr": "بريمبران",
+      "aliases": [
+        "Primperan",
+        "بريمبران",
+        "Metoclopramide"
+      ],
+      "ingredients": [
+        "metoclopramide"
+      ],
+      "categoryAr": "دواء للغثيان وحركة المعدة",
+      "categoryEn": "Nausea and gut-motility medicine",
+      "purposeAr": "قد يساعد على تخفيف الغثيان وتحسين حركة المعدة بوصفة الطبيب.",
+      "purposeEn": "May help relieve nausea and improve stomach movement when prescribed.",
+      "foodAdviceAr": "قد يوصي الطبيب بتناوله قبل الطعام؛ لا تستخدمه لفترة أطول من الموصوفة.",
+      "foodAdviceEn": "A clinician may recommend taking it before food; do not use it longer than prescribed."
+    },
+    {
+      "brandEn": "Duspatalin",
+      "brandAr": "دوسباتالين",
+      "aliases": [
+        "Duspatalin",
+        "دوسباتالين",
+        "Mebeverine"
+      ],
+      "ingredients": [
+        "mebeverine"
+      ],
+      "categoryAr": "مضاد لتقلصات الأمعاء",
+      "categoryEn": "Antispasmodic",
+      "purposeAr": "يساعد على تهدئة تقلصات الأمعاء في حالات يحددها الطبيب.",
+      "purposeEn": "Helps ease intestinal cramps in clinician-specified conditions.",
+      "foodAdviceAr": "تختلف التعليمات حسب الشكل؛ بعض الأنواع تؤخذ قبل الطعام. راجع النشرة.",
+      "foodAdviceEn": "Instructions vary by formulation; some are taken before food. Check the leaflet."
+    },
+    {
+      "brandEn": "Buscopan",
+      "brandAr": "بوسكوبان",
+      "aliases": [
+        "Buscopan",
+        "بوسكوبان",
+        "Hyoscine butylbromide"
+      ],
+      "ingredients": [
+        "hyoscine_butylbromide"
+      ],
+      "categoryAr": "مضاد لتقلصات البطن",
+      "categoryEn": "Abdominal antispasmodic",
+      "purposeAr": "يساعد على تخفيف بعض تقلصات البطن بوصفة أو إرشاد الصيدلي.",
+      "purposeEn": "Helps relieve some abdominal cramps when advised by a clinician or pharmacist.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ اطلب المشورة إذا كان الألم شديداً أو مستمراً.",
+      "foodAdviceEn": "Usually may be taken with or without food; seek advice for severe or persistent pain."
+    },
+    {
+      "brandEn": "Zyrtec",
+      "brandAr": "زيرتك",
+      "aliases": [
+        "Zyrtec",
+        "زيرتك",
+        "Cetirizine"
+      ],
+      "ingredients": [
+        "cetirizine"
+      ],
+      "categoryAr": "مضاد للحساسية",
+      "categoryEn": "Antihistamine",
+      "purposeAr": "يخفف أعراض الحساسية مثل العطس والحكة وسيلان الأنف.",
+      "purposeEn": "Relieves allergy symptoms such as sneezing, itching, and a runny nose.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه؛ قد يسبب النعاس لدى بعض الأشخاص.",
+      "foodAdviceEn": "May be taken with or without food; it can cause drowsiness in some people."
+    },
+    {
+      "brandEn": "Telfast",
+      "brandAr": "تلفاست",
+      "aliases": [
+        "Telfast",
+        "تلفاست",
+        "Fexofenadine"
+      ],
+      "ingredients": [
+        "fexofenadine"
+      ],
+      "categoryAr": "مضاد للحساسية",
+      "categoryEn": "Antihistamine",
+      "purposeAr": "يخفف أعراض الحساسية مثل العطس والحكة والارتكاريا.",
+      "purposeEn": "Relieves allergy symptoms such as sneezing, itching, and hives.",
+      "foodAdviceAr": "تجنب تناوله مع عصائر التفاح أو البرتقال أو الجريب فروت، وافصل مضادات الحموضة حسب النشرة.",
+      "foodAdviceEn": "Avoid taking it with apple, orange, or grapefruit juice; separate antacids as directed in the leaflet."
+    },
+    {
+      "brandEn": "Aerius",
+      "brandAr": "إيريوس",
+      "aliases": [
+        "Aerius",
+        "إيريوس",
+        "Desloratadine"
+      ],
+      "ingredients": [
+        "desloratadine"
+      ],
+      "categoryAr": "مضاد للحساسية",
+      "categoryEn": "Antihistamine",
+      "purposeAr": "يخفف أعراض الحساسية مثل العطس والحكة وسيلان الأنف.",
+      "purposeEn": "Relieves allergy symptoms such as sneezing, itching, and a runny nose.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ قد يسبب النعاس لدى بعض الأشخاص.",
+      "foodAdviceEn": "Usually may be taken with or without food; drowsiness can occur in some people."
+    },
+    {
+      "brandEn": "Ventolin",
+      "brandAr": "فنتولين",
+      "aliases": [
+        "Ventolin",
+        "فنتولين",
+        "Salbutamol",
+        "Albuterol"
+      ],
+      "ingredients": [
+        "salbutamol"
+      ],
+      "categoryAr": "موسع للشعب الهوائية",
+      "categoryEn": "Bronchodilator",
+      "purposeAr": "يساعد على فتح الشعب الهوائية وتخفيف ضيق النفس أو الصفير حسب خطة الطبيب.",
+      "purposeEn": "Helps open the airways and relieve wheezing or breathlessness as part of a clinician's plan.",
+      "foodAdviceAr": "لا ينطبق عادةً على البخاخ؛ استخدمه بالطريقة والجرعة الموصوفتين.",
+      "foodAdviceEn": "Food is not usually relevant for the inhaler; use it with the prescribed technique and dose."
+    },
+    {
+      "brandEn": "Seretide",
+      "brandAr": "سيريتايد",
+      "aliases": [
+        "Seretide",
+        "سيريتايد",
+        "Fluticasone salmeterol"
+      ],
+      "ingredients": [
+        "fluticasone",
+        "salmeterol"
+      ],
+      "categoryAr": "بخاخ تحكم للربو أو الانسداد الرئوي",
+      "categoryEn": "Asthma or COPD controller inhaler",
+      "purposeAr": "بخاخ مركب للتحكم طويل الأمد في أعراض الربو أو الانسداد الرئوي حسب وصف الطبيب.",
+      "purposeEn": "A combination inhaler for long-term asthma or COPD control when prescribed.",
+      "foodAdviceAr": "لا ينطبق عادةً على البخاخ؛ مضمضة الفم بعد الاستخدام تقلل مشكلات الفم.",
+      "foodAdviceEn": "Food is not usually relevant for the inhaler; rinse your mouth after use to reduce mouth problems."
+    },
+    {
+      "brandEn": "Symbicort",
+      "brandAr": "سيمبيكورت",
+      "aliases": [
+        "Symbicort",
+        "سيمبيكورت",
+        "Budesonide formoterol"
+      ],
+      "ingredients": [
+        "budesonide",
+        "formoterol"
+      ],
+      "categoryAr": "بخاخ تحكم للربو أو الانسداد الرئوي",
+      "categoryEn": "Asthma or COPD controller inhaler",
+      "purposeAr": "بخاخ مركب للتحكم في أعراض التنفس حسب خطة الطبيب.",
+      "purposeEn": "A combination inhaler used to control breathing symptoms as directed by a clinician.",
+      "foodAdviceAr": "لا ينطبق عادةً على البخاخ؛ مضمضة الفم بعد الاستخدام تقلل مشكلات الفم.",
+      "foodAdviceEn": "Food is not usually relevant for the inhaler; rinse your mouth after use to reduce mouth problems."
+    },
+    {
+      "brandEn": "Prednisolone",
+      "brandAr": "بريدنيزولون",
+      "aliases": [
+        "Prednisolone",
+        "بريدنيزولون",
+        "Prednisolone"
+      ],
+      "ingredients": [
+        "prednisolone"
+      ],
+      "categoryAr": "كورتيزون مضاد للالتهاب",
+      "categoryEn": "Anti-inflammatory corticosteroid",
+      "purposeAr": "يقلل الالتهاب ونشاط المناعة في حالات يحددها الطبيب.",
+      "purposeEn": "Reduces inflammation and immune activity in clinician-specified conditions.",
+      "foodAdviceAr": "يؤخذ غالباً مع الطعام لتقليل تهيج المعدة؛ لا توقفه فجأة دون توجيه الطبيب.",
+      "foodAdviceEn": "Often taken with food to reduce stomach irritation; do not stop suddenly without medical advice."
+    },
+    {
+      "brandEn": "Euthyrox",
+      "brandAr": "يوتيروكس",
+      "aliases": [
+        "Euthyrox",
+        "يوتيروكس",
+        "Levothyroxine"
+      ],
+      "ingredients": [
+        "levothyroxine"
+      ],
+      "categoryAr": "هرمون بديل للغدة الدرقية",
+      "categoryEn": "Thyroid hormone replacement",
+      "purposeAr": "يعوض هرمون الغدة الدرقية عند انخفاضه حسب متابعة الطبيب.",
+      "purposeEn": "Replaces thyroid hormone when levels are low, with clinician monitoring.",
+      "foodAdviceAr": "يؤخذ عادةً على معدة فارغة وبطريقة ثابتة؛ افصل الحديد والكالسيوم حسب توجيه الصيدلي.",
+      "foodAdviceEn": "Usually taken on an empty stomach consistently; separate iron and calcium as advised by a pharmacist."
+    },
+    {
+      "brandEn": "Tardyferon",
+      "brandAr": "تارديفيرون",
+      "aliases": [
+        "Tardyferon",
+        "تارديفيرون",
+        "Ferrous sulfate"
+      ],
+      "ingredients": [
+        "ferrous_sulfate"
+      ],
+      "categoryAr": "مكمل حديد",
+      "categoryEn": "Iron supplement",
+      "purposeAr": "يعوض نقص الحديد في حالات يحددها الطبيب بعد التقييم.",
+      "purposeEn": "Replaces iron in deficiency when recommended after assessment.",
+      "foodAdviceAr": "قد يقل امتصاصه مع الشاي والقهوة والكالسيوم وبعض الأدوية؛ اسأل الصيدلي عن الفصل، والطعام قد يقلل تهيج المعدة.",
+      "foodAdviceEn": "Tea, coffee, calcium, and some medicines may reduce absorption; ask a pharmacist about spacing. Food may reduce stomach irritation."
+    },
+    {
+      "brandEn": "Calcium D",
+      "brandAr": "كالسيوم د",
+      "aliases": [
+        "Calcium D",
+        "Calcium + Vitamin D",
+        "كالسيوم د",
+        "كالسيوم"
+      ],
+      "ingredients": [
+        "calcium"
+      ],
+      "categoryAr": "مكمل كالسيوم",
+      "categoryEn": "Calcium supplement",
+      "purposeAr": "مكمل كالسيوم قد يوصي به الطبيب لصحة العظام عند الحاجة.",
+      "purposeEn": "A calcium supplement a clinician may recommend when needed for bone health.",
+      "foodAdviceAr": "تعتمد طريقة تناوله على نوع الملح والمنتج؛ افصله عن الحديد ودواء الغدة حسب إرشاد الصيدلي.",
+      "foodAdviceEn": "How to take it depends on the salt and product; separate it from iron and thyroid medicine as a pharmacist advises."
+    },
+    {
+      "brandEn": "Otrivin",
+      "brandAr": "أوتريفين",
+      "aliases": [
+        "Otrivin",
+        "أوتريفين",
+        "Xylometazoline"
+      ],
+      "ingredients": [
+        "xylometazoline"
+      ],
+      "categoryAr": "بخاخ مزيل لاحتقان الأنف",
+      "categoryEn": "Nasal decongestant",
+      "purposeAr": "ده بخاخ بيقلل تورم بطانة الأنف مؤقتاً عشان يساعدك تتنفس بسهولة أكتر وقت الاحتقان.",
+      "purposeEn": "Provides temporary nasal congestion relief by narrowing swollen blood vessels in the nasal passages, making breathing easier.",
+      "foodAdviceAr": "لا علاقة له بالطعام عادةً؛ لا تستخدمه لأكثر من المدة المحددة في النشرة لتجنب زيادة الاحتقان.",
+      "foodAdviceEn": "Food is not usually relevant; do not use longer than the leaflet directs to avoid worsening congestion."
+    },
+    {
+      "brandEn": "Singulair",
+      "brandAr": "سينجولير",
+      "aliases": [
+        "Singulair",
+        "سينجولير",
+        "Montelukast"
+      ],
+      "ingredients": [
+        "montelukast"
+      ],
+      "categoryAr": "دواء للحساسية والربو",
+      "categoryEn": "Allergy and asthma medicine",
+      "purposeAr": "يساعد على الوقاية من أعراض الربو أو الحساسية حسب وصف الطبيب، وليس إسعافاً فورياً لنوبة الربو.",
+      "purposeEn": "Helps prevent asthma or allergy symptoms when prescribed; it is not immediate rescue treatment for an asthma attack.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ اتبع موعد الوصفة.",
+      "foodAdviceEn": "Usually may be taken with or without food; follow the prescribed timing."
+    },
+    {
+      "brandEn": "Duphalac",
+      "brandAr": "دوفالاك",
+      "aliases": [
+        "Duphalac",
+        "دوفالاك",
+        "Lactulose"
+      ],
+      "ingredients": [
+        "lactulose"
+      ],
+      "categoryAr": "ملين",
+      "categoryEn": "Laxative",
+      "purposeAr": "يساعد على تليين البراز وتخفيف الإمساك.",
+      "purposeEn": "Helps soften stools and relieve constipation.",
+      "foodAdviceAr": "يمكن تناوله مع الطعام أو بدونه عادةً؛ اشرب السوائل حسب نصيحة الطبيب.",
+      "foodAdviceEn": "Usually may be taken with or without food; drink fluids as advised by your clinician."
+    },
+    {
+      "brandEn": "Isoptin",
+      "brandAr": "إيزوبتين",
+      "aliases": [
+        "Isoptin",
+        "إيزوبتين",
+        "Verapamil"
+      ],
+      "ingredients": [
+        "verapamil"
+      ],
+      "categoryAr": "دواء للقلب والضغط",
+      "categoryEn": "Heart and blood pressure medicine",
+      "purposeAr": "يساعد على تنظيم ضغط الدم أو ضربات القلب في حالات يحددها الطبيب.",
+      "purposeEn": "Helps manage blood pressure or heart rate in clinician-specified conditions.",
+      "foodAdviceAr": "تختلف التعليمات حسب الشكل؛ تجنب الجريب فروت إذا نصت النشرة على ذلك.",
+      "foodAdviceEn": "Instructions vary by formulation; avoid grapefruit if directed by the leaflet."
+    },
+    {
+      "brandEn": "Tildiem",
+      "brandAr": "تيلديم",
+      "aliases": [
+        "Tildiem",
+        "تيلديم",
+        "Diltiazem"
+      ],
+      "ingredients": [
+        "diltiazem"
+      ],
+      "categoryAr": "دواء للقلب والضغط",
+      "categoryEn": "Heart and blood pressure medicine",
+      "purposeAr": "يساعد على خفض ضغط الدم أو علاج الذبحة في حالات يحددها الطبيب.",
+      "purposeEn": "Helps lower blood pressure or treat angina in clinician-specified conditions.",
+      "foodAdviceAr": "تختلف التعليمات حسب الشكل؛ اتبع النشرة وخذه في مواعيد ثابتة.",
+      "foodAdviceEn": "Instructions vary by formulation; follow the leaflet and take it consistently."
+    }
+  ]
+}
